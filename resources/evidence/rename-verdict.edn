@@ -1,0 +1,231 @@
+{:bundle/version 1,
+ :certificates
+ {:refine/s.1.assign
+  {:artifact
+   "sha256:3d7ae05925b49b206888f94750b7a0a3b1c6026e64e3a65a8b731a4e4f79d163",
+   :law-id :refine/s.1.assign,
+   :params [len :- Int found :- Int],
+   :prop
+   (=>
+    (>= Int len 0)
+    (=>
+     (>= Int found 0)
+     (=>
+      (<= Int found 1)
+      (=>
+       (And (>= Int len 0) (= Int found 1))
+       (And
+        (And
+         (And
+          (=> (= Int found 1) (= Int 0 0))
+          (=> (And (= Int found 0) (< Int len 1)) (= Int 0 1)))
+         (=> (And (= Int found 0) (> Int len 200)) (= Int 0 1)))
+        (=>
+         (And (And (= Int found 0) (>= Int len 1)) (<= Int len 200))
+         (= Int 0 1))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (intro h3)
+    (constructor)
+    (constructor)
+    (constructor)
+    (intro h4)
+    (omega)
+    (intro h5)
+    (omega)
+    (intro h6)
+    (omega)
+    (intro h7)
+    (omega)],
+   :theorem refine_cd0686dd3db5_s_1_assign},
+  :refine/s.2.assign
+  {:artifact
+   "sha256:e8fe17e43c3cc045a1304324db83754cb0206164b5be45f3ef80484380730b4d",
+   :law-id :refine/s.2.assign,
+   :params [len :- Int found :- Int],
+   :prop
+   (=>
+    (>= Int len 0)
+    (=>
+     (>= Int found 0)
+     (=>
+      (<= Int found 1)
+      (=>
+       (And (>= Int len 0) (And (= Int found 0) (< Int len 1)))
+       (And
+        (And
+         (And
+          (=> (= Int found 1) (= Int 0 1))
+          (=> (And (= Int found 0) (< Int len 1)) (= Int 0 0)))
+         (=> (And (= Int found 0) (> Int len 200)) (= Int 0 1)))
+        (=>
+         (And (And (= Int found 0) (>= Int len 1)) (<= Int len 200))
+         (= Int 0 1))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (intro h3)
+    (constructor)
+    (constructor)
+    (constructor)
+    (intro h4)
+    (omega)
+    (intro h5)
+    (omega)
+    (intro h6)
+    (omega)
+    (intro h7)
+    (omega)],
+   :theorem refine_cd0686dd3db5_s_2_assign},
+  :refine/s.3.assign
+  {:artifact
+   "sha256:3ce2ab4fd0e03b66ecaed2cb63ac768b5b64fdd969147b5cf4afe5fef87930d7",
+   :law-id :refine/s.3.assign,
+   :params [len :- Int found :- Int],
+   :prop
+   (=>
+    (>= Int len 0)
+    (=>
+     (>= Int found 0)
+     (=>
+      (<= Int found 1)
+      (=>
+       (And (>= Int len 0) (And (= Int found 0) (> Int len 200)))
+       (And
+        (And
+         (And
+          (=> (= Int found 1) (= Int 0 1))
+          (=> (And (= Int found 0) (< Int len 1)) (= Int 0 1)))
+         (=> (And (= Int found 0) (> Int len 200)) (= Int 0 0)))
+        (=>
+         (And (And (= Int found 0) (>= Int len 1)) (<= Int len 200))
+         (= Int 0 1))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (intro h3)
+    (constructor)
+    (constructor)
+    (constructor)
+    (intro h4)
+    (omega)
+    (intro h5)
+    (omega)
+    (intro h6)
+    (omega)
+    (intro h7)
+    (omega)],
+   :theorem refine_cd0686dd3db5_s_3_assign},
+  :refine/s.4.assign
+  {:artifact
+   "sha256:207709c2e8f517f12a65df45570816ff616085d0f18cf785d2c2fee4b6521cb0",
+   :law-id :refine/s.4.assign,
+   :params [len :- Int found :- Int],
+   :prop
+   (=>
+    (>= Int len 0)
+    (=>
+     (>= Int found 0)
+     (=>
+      (<= Int found 1)
+      (=>
+       (And
+        (>= Int len 0)
+        (And (And (= Int found 0) (>= Int len 1)) (<= Int len 200)))
+       (And
+        (And
+         (And
+          (=> (= Int found 1) (= Int 0 1))
+          (=> (And (= Int found 0) (< Int len 1)) (= Int 0 1)))
+         (=> (And (= Int found 0) (> Int len 200)) (= Int 0 1)))
+        (=>
+         (And (And (= Int found 0) (>= Int len 1)) (<= Int len 200))
+         (= Int 0 0))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (intro h3)
+    (constructor)
+    (constructor)
+    (constructor)
+    (intro h4)
+    (omega)
+    (intro h5)
+    (omega)
+    (intro h6)
+    (omega)
+    (intro h7)
+    (omega)],
+   :theorem refine_cd0686dd3db5_s_4_assign},
+  :refine/s.coverage
+  {:artifact
+   "sha256:53943c7eaa77f3a72e9489993948d1171aa4de732beea18aef2837daf887fb0e",
+   :law-id :refine/s.coverage,
+   :params [len :- Int found :- Int],
+   :prop
+   (=>
+    (>= Int len 0)
+    (=>
+     (>= Int found 0)
+     (=>
+      (<= Int found 1)
+      (=>
+       (>= Int len 0)
+       (Or
+        (Or
+         (Or (= Int found 1) (And (= Int found 0) (< Int len 1)))
+         (And (= Int found 0) (> Int len 200)))
+        (And
+         (And (= Int found 0) (>= Int len 1))
+         (<= Int len 200))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics [(intro h0) (intro h1) (intro h2) (intro h3) (omega)],
+   :theorem refine_cd0686dd3db5_s_coverage}},
+ :domain :todo.decision/rename-verdict,
+ :domain-version
+ "sha256:249d88568e9d48d555bc1a4016853c3476c35c9c3681179534c3bc20e65320d5",
+ :inductive {},
+ :laws
+ {:refine/s.1.assign
+  {:certificate :refine/s.1.assign,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.2.assign
+  {:certificate :refine/s.2.assign,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.3.assign
+  {:certificate :refine/s.3.assign,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.4.assign
+  {:certificate :refine/s.4.assign,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.coverage
+  {:certificate :refine/s.coverage,
+   :kind :refinement,
+   :status :proven}},
+ :lowering/version 4,
+ :machines {},
+ :model-checks {},
+ :module "todo-rename-verdict",
+ :mutants {},
+ :seeds [],
+ :spec-hash
+ "sha256:10defb3502684b93e4a48bc2e6978240d39350e9a7190de80a40ef0440dc09b2",
+ :versions {}}

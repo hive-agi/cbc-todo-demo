@@ -1,0 +1,110 @@
+{:certificate/format 1
+ :hive-domain/version "0.5.3"
+ :machine :todo.machine/list
+ :machine-hash "sha256:290a27611d5fd365485747ba4ad0882eb643d80afc148f880110afc436a26f0f"
+ :source {:spec todo.model/spec-with-domain, :machine :todo.machine/list, :out "resources/evidence/machine.certificate.edn"}
+ :states
+ [{:next 1, :slot-1 :free, :title-1 :none, :slot-2 :free, :title-2 :none, :slot-3 :free, :title-3 :none}
+  {:next 2, :slot-1 :open, :title-1 :ok, :slot-2 :free, :title-2 :none, :slot-3 :free, :title-3 :none}
+  {:next 3, :slot-1 :open, :title-1 :ok, :slot-2 :open, :title-2 :ok, :slot-3 :free, :title-3 :none}
+  {:next 2, :slot-1 :done, :title-1 :ok, :slot-2 :free, :title-2 :none, :slot-3 :free, :title-3 :none}
+  {:next 2, :slot-1 :gone, :title-1 :none, :slot-2 :free, :title-2 :none, :slot-3 :free, :title-3 :none}
+  {:next 4, :slot-1 :open, :title-1 :ok, :slot-2 :open, :title-2 :ok, :slot-3 :open, :title-3 :ok}
+  {:next 3, :slot-1 :done, :title-1 :ok, :slot-2 :open, :title-2 :ok, :slot-3 :free, :title-3 :none}
+  {:next 3, :slot-1 :open, :title-1 :ok, :slot-2 :done, :title-2 :ok, :slot-3 :free, :title-3 :none}
+  {:next 3, :slot-1 :gone, :title-1 :none, :slot-2 :open, :title-2 :ok, :slot-3 :free, :title-3 :none}
+  {:next 3, :slot-1 :open, :title-1 :ok, :slot-2 :gone, :title-2 :none, :slot-3 :free, :title-3 :none}
+  {:next 4, :slot-1 :done, :title-1 :ok, :slot-2 :open, :title-2 :ok, :slot-3 :open, :title-3 :ok}
+  {:next 4, :slot-1 :open, :title-1 :ok, :slot-2 :done, :title-2 :ok, :slot-3 :open, :title-3 :ok}
+  {:next 4, :slot-1 :open, :title-1 :ok, :slot-2 :open, :title-2 :ok, :slot-3 :done, :title-3 :ok}
+  {:next 4, :slot-1 :gone, :title-1 :none, :slot-2 :open, :title-2 :ok, :slot-3 :open, :title-3 :ok}
+  {:next 4, :slot-1 :open, :title-1 :ok, :slot-2 :gone, :title-2 :none, :slot-3 :open, :title-3 :ok}
+  {:next 4, :slot-1 :open, :title-1 :ok, :slot-2 :open, :title-2 :ok, :slot-3 :gone, :title-3 :none}
+  {:next 3, :slot-1 :done, :title-1 :ok, :slot-2 :done, :title-2 :ok, :slot-3 :free, :title-3 :none}
+  {:next 3, :slot-1 :done, :title-1 :ok, :slot-2 :gone, :title-2 :none, :slot-3 :free, :title-3 :none}
+  {:next 3, :slot-1 :gone, :title-1 :none, :slot-2 :done, :title-2 :ok, :slot-3 :free, :title-3 :none}
+  {:next 3, :slot-1 :gone, :title-1 :none, :slot-2 :gone, :title-2 :none, :slot-3 :free, :title-3 :none}
+  {:next 4, :slot-1 :done, :title-1 :ok, :slot-2 :done, :title-2 :ok, :slot-3 :open, :title-3 :ok}
+  {:next 4, :slot-1 :done, :title-1 :ok, :slot-2 :open, :title-2 :ok, :slot-3 :done, :title-3 :ok}
+  {:next 4, :slot-1 :done, :title-1 :ok, :slot-2 :gone, :title-2 :none, :slot-3 :open, :title-3 :ok}
+  {:next 4, :slot-1 :done, :title-1 :ok, :slot-2 :open, :title-2 :ok, :slot-3 :gone, :title-3 :none}
+  {:next 4, :slot-1 :open, :title-1 :ok, :slot-2 :done, :title-2 :ok, :slot-3 :done, :title-3 :ok}
+  {:next 4, :slot-1 :gone, :title-1 :none, :slot-2 :done, :title-2 :ok, :slot-3 :open, :title-3 :ok}
+  {:next 4, :slot-1 :open, :title-1 :ok, :slot-2 :done, :title-2 :ok, :slot-3 :gone, :title-3 :none}
+  {:next 4, :slot-1 :gone, :title-1 :none, :slot-2 :open, :title-2 :ok, :slot-3 :done, :title-3 :ok}
+  {:next 4, :slot-1 :open, :title-1 :ok, :slot-2 :gone, :title-2 :none, :slot-3 :done, :title-3 :ok}
+  {:next 4, :slot-1 :gone, :title-1 :none, :slot-2 :gone, :title-2 :none, :slot-3 :open, :title-3 :ok}
+  {:next 4, :slot-1 :gone, :title-1 :none, :slot-2 :open, :title-2 :ok, :slot-3 :gone, :title-3 :none}
+  {:next 4, :slot-1 :open, :title-1 :ok, :slot-2 :gone, :title-2 :none, :slot-3 :gone, :title-3 :none}
+  {:next 4, :slot-1 :done, :title-1 :ok, :slot-2 :done, :title-2 :ok, :slot-3 :done, :title-3 :ok}
+  {:next 4, :slot-1 :done, :title-1 :ok, :slot-2 :done, :title-2 :ok, :slot-3 :gone, :title-3 :none}
+  {:next 4, :slot-1 :done, :title-1 :ok, :slot-2 :gone, :title-2 :none, :slot-3 :done, :title-3 :ok}
+  {:next 4, :slot-1 :done, :title-1 :ok, :slot-2 :gone, :title-2 :none, :slot-3 :gone, :title-3 :none}
+  {:next 4, :slot-1 :gone, :title-1 :none, :slot-2 :done, :title-2 :ok, :slot-3 :done, :title-3 :ok}
+  {:next 4, :slot-1 :gone, :title-1 :none, :slot-2 :done, :title-2 :ok, :slot-3 :gone, :title-3 :none}
+  {:next 4, :slot-1 :gone, :title-1 :none, :slot-2 :gone, :title-2 :none, :slot-3 :done, :title-3 :ok}
+  {:next 4, :slot-1 :gone, :title-1 :none, :slot-2 :gone, :title-2 :none, :slot-3 :gone, :title-3 :none}]
+ :parents
+ [nil
+  [0 :todo.machine/add-1 {:title :ok}]
+  [1 :todo.machine/add-2 {:title :ok}]
+  [1 :todo.machine/complete-1 {}]
+  [1 :todo.machine/delete-1 {}]
+  [2 :todo.machine/add-3 {:title :ok}]
+  [2 :todo.machine/complete-1 {}]
+  [2 :todo.machine/complete-2 {}]
+  [2 :todo.machine/delete-1 {}]
+  [2 :todo.machine/delete-2 {}]
+  [5 :todo.machine/complete-1 {}]
+  [5 :todo.machine/complete-2 {}]
+  [5 :todo.machine/complete-3 {}]
+  [5 :todo.machine/delete-1 {}]
+  [5 :todo.machine/delete-2 {}]
+  [5 :todo.machine/delete-3 {}]
+  [6 :todo.machine/complete-2 {}]
+  [6 :todo.machine/delete-2 {}]
+  [7 :todo.machine/delete-1 {}]
+  [8 :todo.machine/delete-2 {}]
+  [10 :todo.machine/complete-2 {}]
+  [10 :todo.machine/complete-3 {}]
+  [10 :todo.machine/delete-2 {}]
+  [10 :todo.machine/delete-3 {}]
+  [11 :todo.machine/complete-3 {}]
+  [11 :todo.machine/delete-1 {}]
+  [11 :todo.machine/delete-3 {}]
+  [12 :todo.machine/delete-1 {}]
+  [12 :todo.machine/delete-2 {}]
+  [13 :todo.machine/delete-2 {}]
+  [13 :todo.machine/delete-3 {}]
+  [14 :todo.machine/delete-3 {}]
+  [20 :todo.machine/complete-3 {}]
+  [20 :todo.machine/delete-3 {}]
+  [21 :todo.machine/delete-2 {}]
+  [22 :todo.machine/delete-3 {}]
+  [24 :todo.machine/delete-1 {}]
+  [25 :todo.machine/delete-3 {}]
+  [27 :todo.machine/delete-2 {}]
+  [29 :todo.machine/delete-3 {}]]
+ :ranks {:todo.machine/can-finish [0 1 2 0 0 3 1 1 1 1 2 2 2 2 2 2 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0]}
+ :mutants
+ [{:transition :todo.machine/add-1, :dropped [:= [:get [:var :state] :next] 1], :verdict :killed, :witness {:kind :domain-exit, :trace [[:todo.machine/add-1 {:title :ok}]], :exit [:todo.machine/add-1 {:title :ok}]}}
+  {:transition :todo.machine/add-1, :dropped [:= [:get [:var :input] :title] :ok], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/add-1 {:title :blank}]}}
+  {:transition :todo.machine/add-2, :dropped [:= [:get [:var :state] :next] 2], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/add-2 {:title :ok}]}}
+  {:transition :todo.machine/add-2, :dropped [:= [:get [:var :input] :title] :ok], :verdict :killed, :witness {:kind :domain-exit, :trace [[:todo.machine/add-1 {:title :ok}]], :exit [:todo.machine/add-2 {:title :blank}]}}
+  {:transition :todo.machine/add-3, :dropped [:= [:get [:var :state] :next] 3], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/add-3 {:title :ok}]}}
+  {:transition :todo.machine/add-3, :dropped [:= [:get [:var :input] :title] :ok], :verdict :killed, :witness {:kind :domain-exit, :trace [[:todo.machine/add-1 {:title :ok}] [:todo.machine/add-2 {:title :ok}]], :exit [:todo.machine/add-3 {:title :blank}]}}
+  {:transition :todo.machine/complete-1, :dropped [:= [:get [:var :state] :slot-1] :open], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/complete-1 {}]}}
+  {:transition :todo.machine/complete-2, :dropped [:= [:get [:var :state] :slot-2] :open], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/complete-2 {}]}}
+  {:transition :todo.machine/complete-3, :dropped [:= [:get [:var :state] :slot-3] :open], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/complete-3 {}]}}
+  {:transition :todo.machine/delete-1, :dropped [:in [:get [:var :state] :slot-1] #{:open :done}], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/delete-1 {}]}}
+  {:transition :todo.machine/delete-2, :dropped [:in [:get [:var :state] :slot-2] #{:open :done}], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/delete-2 {}]}}
+  {:transition :todo.machine/delete-3, :dropped [:in [:get [:var :state] :slot-3] #{:open :done}], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/delete-3 {}]}}
+  {:transition :todo.machine/rename-1, :dropped [:in [:get [:var :state] :slot-1] #{:open :done}], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/rename-1 {:title :ok}]}}
+  {:transition :todo.machine/rename-1, :dropped [:= [:get [:var :input] :title] :ok], :verdict :killed, :witness {:kind :domain-exit, :trace [[:todo.machine/add-1 {:title :ok}]], :exit [:todo.machine/rename-1 {:title :blank}]}}
+  {:transition :todo.machine/rename-2, :dropped [:in [:get [:var :state] :slot-2] #{:open :done}], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/rename-2 {:title :ok}]}}
+  {:transition :todo.machine/rename-2, :dropped [:= [:get [:var :input] :title] :ok], :verdict :killed, :witness {:kind :domain-exit, :trace [[:todo.machine/add-1 {:title :ok}] [:todo.machine/add-2 {:title :ok}]], :exit [:todo.machine/rename-2 {:title :blank}]}}
+  {:transition :todo.machine/rename-3, :dropped [:in [:get [:var :state] :slot-3] #{:open :done}], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/rename-3 {:title :ok}]}}
+  {:transition :todo.machine/rename-3, :dropped [:= [:get [:var :input] :title] :ok], :verdict :killed, :witness {:kind :domain-exit, :trace [[:todo.machine/add-1 {:title :ok}] [:todo.machine/add-2 {:title :ok}] [:todo.machine/add-3 {:title :ok}]], :exit [:todo.machine/rename-3 {:title :blank}]}}
+  {:transition :todo.machine/reopen-1, :dropped [:= [:get [:var :state] :slot-1] :done], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/reopen-1 {}]}}
+  {:transition :todo.machine/reopen-2, :dropped [:= [:get [:var :state] :slot-2] :done], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/reopen-2 {}]}}
+  {:transition :todo.machine/reopen-3, :dropped [:= [:get [:var :state] :slot-3] :done], :verdict :killed, :witness {:kind :domain-exit, :trace [], :exit [:todo.machine/reopen-3 {}]}}]}

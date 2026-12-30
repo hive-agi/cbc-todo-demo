@@ -1,0 +1,97 @@
+{:bundle/version 1,
+ :certificates
+ {:refine/s.1.assign
+  {:artifact
+   "sha256:b4ff003ea57a483dceea3379f6cbdf36c751ed429163508b7231a43a4e237115",
+   :law-id :refine/s.1.assign,
+   :params [found :- Int],
+   :prop
+   (=>
+    (>= Int found 0)
+    (=>
+     (<= Int found 1)
+     (=>
+      (And (= Int 0 0) (= Int found 1))
+      (And
+       (=> (= Int found 1) (= Int 0 0))
+       (=> (= Int found 0) (= Int 0 1)))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (constructor)
+    (intro h3)
+    (omega)
+    (intro h4)
+    (omega)],
+   :theorem refine_99875fe26340_s_1_assign},
+  :refine/s.2.assign
+  {:artifact
+   "sha256:61aeecb74680a037e5ed1ca54070e6e2d6c7cc502d72bc2d10bc82f712f4a7c6",
+   :law-id :refine/s.2.assign,
+   :params [found :- Int],
+   :prop
+   (=>
+    (>= Int found 0)
+    (=>
+     (<= Int found 1)
+     (=>
+      (And (= Int 0 0) (= Int found 0))
+      (And
+       (=> (= Int found 1) (= Int 0 1))
+       (=> (= Int found 0) (= Int 0 0)))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (constructor)
+    (intro h3)
+    (omega)
+    (intro h4)
+    (omega)],
+   :theorem refine_99875fe26340_s_2_assign},
+  :refine/s.coverage
+  {:artifact
+   "sha256:d093499254dbf30579b988de7721742a014c804e9cbf6b272ae1b22e22a926b0",
+   :law-id :refine/s.coverage,
+   :params [found :- Int],
+   :prop
+   (=>
+    (>= Int found 0)
+    (=>
+     (<= Int found 1)
+     (=> (= Int 0 0) (Or (= Int found 1) (= Int found 0))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics [(intro h0) (intro h1) (intro h2) (omega)],
+   :theorem refine_99875fe26340_s_coverage}},
+ :domain :todo.decision/existing-verdict,
+ :domain-version
+ "sha256:abd4d6fb948571380a5c2925fc43f2829e9bb40ce0d99dddfabcc4775dd32c6f",
+ :inductive {},
+ :laws
+ {:refine/s.1.assign
+  {:certificate :refine/s.1.assign,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.2.assign
+  {:certificate :refine/s.2.assign,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.coverage
+  {:certificate :refine/s.coverage,
+   :kind :refinement,
+   :status :proven}},
+ :lowering/version 4,
+ :machines {},
+ :model-checks {},
+ :module "todo-existing-verdict",
+ :mutants {},
+ :seeds [],
+ :spec-hash
+ "sha256:4ea729b3fbf4c669a9d840584f5660c72851dc49dc22b3e0ecb506d1ce546c28",
+ :versions {}}

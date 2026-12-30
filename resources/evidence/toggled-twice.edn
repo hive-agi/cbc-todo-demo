@@ -1,0 +1,181 @@
+{:bundle/version 1,
+ :certificates
+ {:refine/op.todo.toggled.effect
+  {:artifact
+   "sha256:a8bdfa5cd3fdcecb6b139b863a45e19e2b97e3b38d4bd9cb4a113aed3c11b7a5",
+   :law-id :refine/op.todo.toggled.effect,
+   :params [k :- Int],
+   :prop
+   (=>
+    (>= Int k 0)
+    (=>
+     (<= Int k 1)
+     (=>
+      (= Int 0 0)
+      (And
+       (=>
+        (= Int k 0)
+        (And
+         (=> (= Int k 0) (= Int 0 0))
+         (=> (Not (= Int k 0)) (= Int 0 1))))
+       (=>
+        (= Int k 1)
+        (And
+         (=> (= Int k 0) (= Int 0 1))
+         (=> (Not (= Int k 0)) (= Int 0 0)))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (constructor)
+    (intro h3)
+    (constructor)
+    (intro h4)
+    (exact h2)
+    (intro h5)
+    (omega)
+    (intro h6)
+    (constructor)
+    (intro h7)
+    (omega)
+    (intro h8)
+    (exact h2)],
+   :theorem refine_b2269e85272d_op_todo_toggled_effect},
+  :refine/s.1.post
+  {:artifact
+   "sha256:5c8544b837041d64f3511fd4533d170e9b4026689119410d3c3f52fc4e5b2216",
+   :law-id :refine/s.1.post,
+   :params [status :- Int once :- Int],
+   :prop
+   (=>
+    (>= Int status 0)
+    (=>
+     (<= Int status 1)
+     (=>
+      (>= Int once 0)
+      (=>
+       (<= Int once 1)
+       (=>
+        (And
+         (= Int 0 0)
+         (And
+          (=> (= Int status 0) (= Int once 1))
+          (=> (= Int status 1) (= Int once 0))))
+        (And
+         (=> (= Int status 0) (= Int once 1))
+         (=> (= Int status 1) (= Int once 0)))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (intro h3)
+    (intro h4)
+    (constructor)
+    (intro h5)
+    (omega)
+    (intro h6)
+    (omega)],
+   :theorem refine_b2269e85272d_s_1_post},
+  :refine/s.1.pre
+  {:artifact
+   "sha256:acb09d6a42725c5ee81dbe7e1949b03bf66f53f1af50bbded057aec29fc8e5b6",
+   :law-id :refine/s.1.pre,
+   :params [],
+   :prop (=> (= Int 0 0) (= Int 0 0)),
+   :prover :ansatz,
+   :status :proven,
+   :tactics [(intro h0) (exact h0)],
+   :theorem refine_b2269e85272d_s_1_pre},
+  :refine/s.3.post
+  {:artifact
+   "sha256:18ffc8f4547438992362d7ea24bd30cd756c8df19582dd21dd7cb66553528412",
+   :law-id :refine/s.3.post,
+   :params [status :- Int once :- Int twice :- Int],
+   :prop
+   (=>
+    (>= Int status 0)
+    (=>
+     (<= Int status 1)
+     (=>
+      (>= Int once 0)
+      (=>
+       (<= Int once 1)
+       (=>
+        (>= Int twice 0)
+        (=>
+         (<= Int twice 1)
+         (=>
+          (And
+           (And
+            (=> (= Int status 0) (= Int once 1))
+            (=> (= Int status 1) (= Int once 0)))
+           (And
+            (=> (= Int once 0) (= Int twice 1))
+            (=> (= Int once 1) (= Int twice 0))))
+          (= Int twice status)))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (intro h3)
+    (intro h4)
+    (intro h5)
+    (intro h6)
+    (omega)],
+   :theorem refine_b2269e85272d_s_3_post},
+  :refine/s.3.pre
+  {:artifact
+   "sha256:730339de2370953430f9332068066a7c24effa762b0be7b0b34aaddc3bb8c806",
+   :law-id :refine/s.3.pre,
+   :params [status :- Int once :- Int],
+   :prop
+   (=>
+    (>= Int status 0)
+    (=>
+     (<= Int status 1)
+     (=>
+      (>= Int once 0)
+      (=>
+       (<= Int once 1)
+       (=>
+        (And
+         (=> (= Int status 0) (= Int once 1))
+         (=> (= Int status 1) (= Int once 0)))
+        (= Int 0 0)))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0) (intro h1) (intro h2) (intro h3) (intro h4) (omega)],
+   :theorem refine_b2269e85272d_s_3_pre}},
+ :domain :todo.decision/toggled-twice,
+ :domain-version
+ "sha256:aa205e8100c97342838c84c0e108dd399571ccd976aa60e3789d83fc1c48f596",
+ :inductive {},
+ :laws
+ {:refine/op.todo.toggled.effect
+  {:certificate :refine/op.todo.toggled.effect,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.1.post
+  {:certificate :refine/s.1.post, :kind :refinement, :status :proven},
+  :refine/s.1.pre
+  {:certificate :refine/s.1.pre, :kind :refinement, :status :proven},
+  :refine/s.3.post
+  {:certificate :refine/s.3.post, :kind :refinement, :status :proven},
+  :refine/s.3.pre
+  {:certificate :refine/s.3.pre, :kind :refinement, :status :proven}},
+ :lowering/version 4,
+ :machines {},
+ :model-checks {},
+ :module "todo-toggled-twice",
+ :mutants {},
+ :seeds [],
+ :spec-hash
+ "sha256:54b3669912866708601d4a3d4ecc3b8b7ff8b087859adb3ef31eb99b2f812321",
+ :versions {}}

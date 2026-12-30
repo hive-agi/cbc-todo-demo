@@ -1,0 +1,21 @@
+{:paths ["src" "resources"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.8"}
+        io.github.hive-agi/hive-domain {:mvn/version "0.5.3"}
+        ;; carries the rules certificate defrefined hashes at compile time
+        io.github.hive-agi/hive-ansatz {:mvn/version "0.1.7"}
+        http-kit/http-kit {:mvn/version "2.8.0"}}
+ :aliases
+ {;; the Ansatz kernel: needed only by `todo.prove`, `todo.prove-machine` and
+  ;; `todo.checks` to prove and re-check; the app runs without it.
+  :kernel {:extra-deps {org.replikativ/ansatz {:mvn/version "0.2.748"}}}
+  :test {:extra-paths ["test"]
+         :extra-deps {org.clojure/test.check {:mvn/version "1.1.1"}}}
+  :cljs {:extra-paths ["resources/public/cljs"]
+         :extra-deps {org.clojure/clojurescript {:mvn/version "1.12.145"}}}
+  ;; the jar that todo.hosting runs from: clojure -T:build uber
+  :build {:deps {io.github.clojure/tools.build {:mvn/version "0.10.11"}}
+          :ns-default build}
+  :dev {:extra-paths ["dev" "test"]
+        :extra-deps {nrepl/nrepl {:mvn/version "1.3.1"}
+                     org.clojure/test.check {:mvn/version "1.1.1"}
+                     org.clojure/clojurescript {:mvn/version "1.12.145"}}}}}

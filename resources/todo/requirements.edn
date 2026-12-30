@@ -1,0 +1,31 @@
+;; The requirements of the TODO demo, as data. Every one has an id; the trace
+;; report (clojure -M:kernel:test -m todo.checks) prints, per id, the law that
+;; states it, what establishes it and the stamp that evidence earns.
+;;
+;; :max-title is a parameter of R1/R2. The refinement trees read it in their
+;; postconditions, the generated code does not: change it here and the build
+;; refuses the old code with a counterexample.
+{:max-title 200
+ :requirements
+ [{:id :R1 :name "title-not-blank"
+   :text "A todo has a title that is not blank: after trimming it has at least one character. An add or rename with a blank title is refused with :blank."}
+  {:id :R2 :name "title-not-too-long"
+   :text "A title has at most :max-title characters after trimming. A longer one is refused with :too-long."}
+  {:id :R3 :name "rename-checks-title-and-id"
+   :text "Rename refuses an unknown id with :unknown-id, and otherwise applies the same title rule as add."}
+  {:id :R4 :name "unknown-id-refused"
+   :text "Toggle, rename and delete of an id that does not exist are refused with :unknown-id and change nothing."}
+  {:id :R5 :name "toggle-flips"
+   :text "Toggle turns an open todo done and a done todo open."}
+  {:id :R6 :name "toggle-involution"
+   :text "Toggling a todo twice gives back its status."}
+  {:id :R7 :name "filter-exact"
+   :text "The list filter :all shows every todo, :open exactly the open ones, :done exactly the done ones."}
+  {:id :R8 :name "ids-unique"
+   :text "Ids are unique and never reused: a new todo gets an id no todo ever had."}
+  {:id :R9 :name "delete-exactly-one"
+   :text "Delete removes exactly the todo it names and no other."}
+  {:id :R10 :name "open-count"
+   :text "The count of open todos equals the number of todos the :open filter shows."}
+  {:id :R11 :name "can-finish"
+   :text "Liveness: from every reachable state a state with no open todo can be reached."}]}

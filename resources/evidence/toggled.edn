@@ -1,0 +1,95 @@
+{:bundle/version 1,
+ :certificates
+ {:refine/s.1.assign
+  {:artifact
+   "sha256:11014388df6a2b7b379bf493ae47325e21044d1104916eed9722ae1a3c9a9dfc",
+   :law-id :refine/s.1.assign,
+   :params [k :- Int],
+   :prop
+   (=>
+    (>= Int k 0)
+    (=>
+     (<= Int k 1)
+     (=>
+      (And (= Int 0 0) (= Int k 0))
+      (And
+       (=> (= Int k 0) (= Int 0 0))
+       (=> (= Int k 1) (= Int 0 1)))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (constructor)
+    (intro h3)
+    (omega)
+    (intro h4)
+    (omega)],
+   :theorem refine_624ef0d16c36_s_1_assign},
+  :refine/s.2.assign
+  {:artifact
+   "sha256:9c97951a42d5e7a4b915c6adc060a2587bed3eadfcc4b027e8970652769fc89a",
+   :law-id :refine/s.2.assign,
+   :params [k :- Int],
+   :prop
+   (=>
+    (>= Int k 0)
+    (=>
+     (<= Int k 1)
+     (=>
+      (And (= Int 0 0) (= Int k 1))
+      (And
+       (=> (= Int k 0) (= Int 0 1))
+       (=> (= Int k 1) (= Int 0 0)))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (constructor)
+    (intro h3)
+    (omega)
+    (intro h4)
+    (omega)],
+   :theorem refine_624ef0d16c36_s_2_assign},
+  :refine/s.coverage
+  {:artifact
+   "sha256:a333340937d87617a9a07b1fcb9911d470b69982d4f5d0bd996601dfe3f9ca2a",
+   :law-id :refine/s.coverage,
+   :params [k :- Int],
+   :prop
+   (=>
+    (>= Int k 0)
+    (=> (<= Int k 1) (=> (= Int 0 0) (Or (= Int k 0) (= Int k 1))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics [(intro h0) (intro h1) (intro h2) (omega)],
+   :theorem refine_624ef0d16c36_s_coverage}},
+ :domain :todo.decision/toggled,
+ :domain-version
+ "sha256:32932274049d4928251a3f17bc153c0e7a4e9ea40d8b433dafbdfd82c3ab11b4",
+ :inductive {},
+ :laws
+ {:refine/s.1.assign
+  {:certificate :refine/s.1.assign,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.2.assign
+  {:certificate :refine/s.2.assign,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.coverage
+  {:certificate :refine/s.coverage,
+   :kind :refinement,
+   :status :proven}},
+ :lowering/version 4,
+ :machines {},
+ :model-checks {},
+ :module "todo-toggled",
+ :mutants {},
+ :seeds [],
+ :spec-hash
+ "sha256:9583e316c9e4d568d74284f15a927bd8b9982d12f284bfa3653d61e6a5e49854",
+ :versions {}}

@@ -1,0 +1,359 @@
+{:bundle/version 1,
+ :certificates
+ {:refine/s.1.assign
+  {:artifact
+   "sha256:fb451817e36a350c6bf2e45de4934b6036afc5d3bea1fbb602407e756ba95c60",
+   :law-id :refine/s.1.assign,
+   :params [filter :- Int status :- Int],
+   :prop
+   (=>
+    (>= Int filter 0)
+    (=>
+     (<= Int filter 2)
+     (=>
+      (>= Int status 0)
+      (=>
+       (<= Int status 1)
+       (=>
+        (And (= Int 0 0) (= Int filter 0))
+        (And
+         (And
+          (And
+           (And
+            (=> (= Int filter 0) (= Int 0 0))
+            (=> (And (= Int filter 1) (= Int status 0)) (= Int 0 0)))
+           (=> (And (= Int filter 1) (= Int status 1)) (= Int 0 1)))
+          (=> (And (= Int filter 2) (= Int status 1)) (= Int 0 0)))
+         (=>
+          (And (= Int filter 2) (= Int status 0))
+          (= Int 0 1)))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (intro h3)
+    (intro h4)
+    (constructor)
+    (constructor)
+    (constructor)
+    (constructor)
+    (intro h5)
+    (omega)
+    (intro h6)
+    (omega)
+    (intro h7)
+    (omega)
+    (intro h8)
+    (omega)
+    (intro h9)
+    (omega)],
+   :theorem refine_3d08e6d65358_s_1_assign},
+  :refine/s.2.1.assign
+  {:artifact
+   "sha256:55ed334920707c059076c57ef13fbd8c09479bdedbde42cc4cebd7fc09321454",
+   :law-id :refine/s.2.1.assign,
+   :params [filter :- Int status :- Int],
+   :prop
+   (=>
+    (>= Int filter 0)
+    (=>
+     (<= Int filter 2)
+     (=>
+      (>= Int status 0)
+      (=>
+       (<= Int status 1)
+       (=>
+        (And (And (= Int 0 0) (= Int filter 1)) (= Int status 0))
+        (And
+         (And
+          (And
+           (And
+            (=> (= Int filter 0) (= Int 0 0))
+            (=> (And (= Int filter 1) (= Int status 0)) (= Int 0 0)))
+           (=> (And (= Int filter 1) (= Int status 1)) (= Int 0 1)))
+          (=> (And (= Int filter 2) (= Int status 1)) (= Int 0 0)))
+         (=>
+          (And (= Int filter 2) (= Int status 0))
+          (= Int 0 1)))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (intro h3)
+    (intro h4)
+    (constructor)
+    (constructor)
+    (constructor)
+    (constructor)
+    (intro h5)
+    (omega)
+    (intro h6)
+    (omega)
+    (intro h7)
+    (omega)
+    (intro h8)
+    (omega)
+    (intro h9)
+    (omega)],
+   :theorem refine_3d08e6d65358_s_2_1_assign},
+  :refine/s.2.2.assign
+  {:artifact
+   "sha256:57c813d0949f080297e3a088e73be3ed484c66fdcb38ccdf64c6602cb937a26b",
+   :law-id :refine/s.2.2.assign,
+   :params [filter :- Int status :- Int],
+   :prop
+   (=>
+    (>= Int filter 0)
+    (=>
+     (<= Int filter 2)
+     (=>
+      (>= Int status 0)
+      (=>
+       (<= Int status 1)
+       (=>
+        (And (And (= Int 0 0) (= Int filter 1)) (= Int status 1))
+        (And
+         (And
+          (And
+           (And
+            (=> (= Int filter 0) (= Int 0 1))
+            (=> (And (= Int filter 1) (= Int status 0)) (= Int 0 1)))
+           (=> (And (= Int filter 1) (= Int status 1)) (= Int 0 0)))
+          (=> (And (= Int filter 2) (= Int status 1)) (= Int 0 1)))
+         (=>
+          (And (= Int filter 2) (= Int status 0))
+          (= Int 0 0)))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (intro h3)
+    (intro h4)
+    (constructor)
+    (constructor)
+    (constructor)
+    (constructor)
+    (intro h5)
+    (omega)
+    (intro h6)
+    (omega)
+    (intro h7)
+    (omega)
+    (intro h8)
+    (omega)
+    (intro h9)
+    (omega)],
+   :theorem refine_3d08e6d65358_s_2_2_assign},
+  :refine/s.2.coverage
+  {:artifact
+   "sha256:03a00e4f9ad9d3ff06f2a54345e6957ace28638aeecf14c783a98ef130977c6a",
+   :law-id :refine/s.2.coverage,
+   :params [filter :- Int status :- Int],
+   :prop
+   (=>
+    (>= Int filter 0)
+    (=>
+     (<= Int filter 2)
+     (=>
+      (>= Int status 0)
+      (=>
+       (<= Int status 1)
+       (=>
+        (And (= Int 0 0) (= Int filter 1))
+        (Or (= Int status 0) (= Int status 1))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0) (intro h1) (intro h2) (intro h3) (intro h4) (omega)],
+   :theorem refine_3d08e6d65358_s_2_coverage},
+  :refine/s.3.1.assign
+  {:artifact
+   "sha256:fec04d59925fb8e10076bfe66dbaba5d1cd7e802881ae9a0b6237d7bfb7c1bf7",
+   :law-id :refine/s.3.1.assign,
+   :params [filter :- Int status :- Int],
+   :prop
+   (=>
+    (>= Int filter 0)
+    (=>
+     (<= Int filter 2)
+     (=>
+      (>= Int status 0)
+      (=>
+       (<= Int status 1)
+       (=>
+        (And (And (= Int 0 0) (= Int filter 2)) (= Int status 1))
+        (And
+         (And
+          (And
+           (And
+            (=> (= Int filter 0) (= Int 0 0))
+            (=> (And (= Int filter 1) (= Int status 0)) (= Int 0 0)))
+           (=> (And (= Int filter 1) (= Int status 1)) (= Int 0 1)))
+          (=> (And (= Int filter 2) (= Int status 1)) (= Int 0 0)))
+         (=>
+          (And (= Int filter 2) (= Int status 0))
+          (= Int 0 1)))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (intro h3)
+    (intro h4)
+    (constructor)
+    (constructor)
+    (constructor)
+    (constructor)
+    (intro h5)
+    (omega)
+    (intro h6)
+    (omega)
+    (intro h7)
+    (omega)
+    (intro h8)
+    (omega)
+    (intro h9)
+    (omega)],
+   :theorem refine_3d08e6d65358_s_3_1_assign},
+  :refine/s.3.2.assign
+  {:artifact
+   "sha256:1aa342aff4a471027a02f783b39206df9945204a6664ae7ebeacda0903a8835f",
+   :law-id :refine/s.3.2.assign,
+   :params [filter :- Int status :- Int],
+   :prop
+   (=>
+    (>= Int filter 0)
+    (=>
+     (<= Int filter 2)
+     (=>
+      (>= Int status 0)
+      (=>
+       (<= Int status 1)
+       (=>
+        (And (And (= Int 0 0) (= Int filter 2)) (= Int status 0))
+        (And
+         (And
+          (And
+           (And
+            (=> (= Int filter 0) (= Int 0 1))
+            (=> (And (= Int filter 1) (= Int status 0)) (= Int 0 1)))
+           (=> (And (= Int filter 1) (= Int status 1)) (= Int 0 0)))
+          (=> (And (= Int filter 2) (= Int status 1)) (= Int 0 1)))
+         (=>
+          (And (= Int filter 2) (= Int status 0))
+          (= Int 0 0)))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0)
+    (intro h1)
+    (intro h2)
+    (intro h3)
+    (intro h4)
+    (constructor)
+    (constructor)
+    (constructor)
+    (constructor)
+    (intro h5)
+    (omega)
+    (intro h6)
+    (omega)
+    (intro h7)
+    (omega)
+    (intro h8)
+    (omega)
+    (intro h9)
+    (omega)],
+   :theorem refine_3d08e6d65358_s_3_2_assign},
+  :refine/s.3.coverage
+  {:artifact
+   "sha256:9b0aa4e8f45420aa611cd81fd17838931da2c4f4c6be564ecd06382a6a9842e9",
+   :law-id :refine/s.3.coverage,
+   :params [filter :- Int status :- Int],
+   :prop
+   (=>
+    (>= Int filter 0)
+    (=>
+     (<= Int filter 2)
+     (=>
+      (>= Int status 0)
+      (=>
+       (<= Int status 1)
+       (=>
+        (And (= Int 0 0) (= Int filter 2))
+        (Or (= Int status 1) (= Int status 0))))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics
+   [(intro h0) (intro h1) (intro h2) (intro h3) (intro h4) (omega)],
+   :theorem refine_3d08e6d65358_s_3_coverage},
+  :refine/s.coverage
+  {:artifact
+   "sha256:5c8a825469f4e675faf798afc278751095bf991371a5a2af15940adb7497f15f",
+   :law-id :refine/s.coverage,
+   :params [filter :- Int],
+   :prop
+   (=>
+    (>= Int filter 0)
+    (=>
+     (<= Int filter 2)
+     (=>
+      (= Int 0 0)
+      (Or (Or (= Int filter 0) (= Int filter 1)) (= Int filter 2))))),
+   :prover :ansatz,
+   :status :proven,
+   :tactics [(intro h0) (intro h1) (intro h2) (omega)],
+   :theorem refine_3d08e6d65358_s_coverage}},
+ :domain :todo.decision/shown,
+ :domain-version
+ "sha256:c6734bc29c5e008f045648a38d57cd684c28bd426cd0cb5730f9d02597a1e189",
+ :inductive {},
+ :laws
+ {:refine/s.1.assign
+  {:certificate :refine/s.1.assign,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.2.1.assign
+  {:certificate :refine/s.2.1.assign,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.2.2.assign
+  {:certificate :refine/s.2.2.assign,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.2.coverage
+  {:certificate :refine/s.2.coverage,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.3.1.assign
+  {:certificate :refine/s.3.1.assign,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.3.2.assign
+  {:certificate :refine/s.3.2.assign,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.3.coverage
+  {:certificate :refine/s.3.coverage,
+   :kind :refinement,
+   :status :proven},
+  :refine/s.coverage
+  {:certificate :refine/s.coverage,
+   :kind :refinement,
+   :status :proven}},
+ :lowering/version 4,
+ :machines {},
+ :model-checks {},
+ :module "todo-shown",
+ :mutants {},
+ :seeds [],
+ :spec-hash
+ "sha256:7326c706d490a70b988b835f6322f99c9f6a67cc16dc84dcaea8a4954e23268e",
+ :versions {}}

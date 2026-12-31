@@ -2,7 +2,7 @@
  :deps {org.clojure/clojure {:mvn/version "1.12.8"}
         io.github.hive-agi/hive-domain {:mvn/version "0.5.3"}
         ;; carries the rules certificate defrefined hashes at compile time
-        io.github.hive-agi/hive-ansatz {:mvn/version "0.1.7"}
+        io.github.hive-agi/hive-ansatz {:mvn/version "0.1.9"}
         http-kit/http-kit {:mvn/version "2.8.0"}}
  :aliases
  {;; the Ansatz kernel: needed only by `todo.prove`, `todo.prove-machine` and
